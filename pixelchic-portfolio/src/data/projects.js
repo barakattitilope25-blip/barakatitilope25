@@ -259,19 +259,6 @@ export const projects = [
   
   // AI-ASSISTED VIDEO / ADVERTISING
   {
-    id: "ai-concept",
-    title: "AI-Assisted Video Concept / Advertising",
-    category: "AI-Assisted Video / Advertising",
-    type: "speculative",
-    thumbnail: "/projects/project-4-thumb.jpg",
-    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ",
-    stillImage: "/projects/project-4-still.jpg",
-    description: "Experimental ad concept using AI tools for rapid visual development.",
-    tools: ["Midjourney", "After Effects", "Premiere Pro"],
-    year: "2024",
-    featured: false
-  },
-  {
     id: "ai-ad-20260630",
     title: "AI-Generated Advertisement",
     category: "AI-Assisted Video / Advertising",
@@ -283,21 +270,6 @@ export const projects = [
     description: "Innovative advertisement created with AI-assisted visual generation.",
     tools: ["Midjourney", "After Effects", "Runway ML"],
     year: "2026",
-    featured: false
-  },
-  
-  // VIDEO EDIT
-  {
-    id: "brand-campaign",
-    title: "Video Edit - Brand Campaign",
-    category: "Video Edit",
-    type: "client",
-    thumbnail: "/projects/project-3-thumb.jpg",
-    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ",
-    stillImage: "/projects/project-3-still.jpg",
-    description: "Fast-paced editing for a brand campaign with dynamic transitions.",
-    tools: ["Premiere Pro", "After Effects"],
-    year: "2024",
     featured: false
   }
 ];

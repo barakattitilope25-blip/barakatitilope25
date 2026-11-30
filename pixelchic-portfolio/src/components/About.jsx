@@ -29,7 +29,7 @@ const About = () => {
       {/* Much narrower container - more minimal */}
       <div className="max-w-3xl mx-auto">
         {/* Photo with Blue Background */}
-        <div className="relative" style={{ marginBottom: '600px' }}>
+        <div className="relative" style={{ marginBottom: '800px' }}>
           {/* Blue Box with Photo - FULLY VISIBLE AT FIRST */}
           <div className="relative rounded-[2.5rem] overflow-hidden bg-blue-600 aspect-[3/4]">
             {/* IMPORTANT: Replace passport.jpeg with a version that has background removed! */}
@@ -79,13 +79,13 @@ const About = () => {
               {/* Job 1 */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div className="text-gray-500 text-sm">
-                  2024 – now
+                  2024 – Present
                 </div>
                 <div className="md:col-span-2">
                   <h4 className="text-white font-medium mb-1 text-sm">Creative Designer</h4>
                   <p className="text-gray-500 mb-3 text-xs">Xtreme Cre8tivity</p>
                   <p className="text-gray-400 text-sm leading-relaxed">
-                    Motion graphics and video editing for brands and creative campaigns.
+                    Motion graphics, video editing, visual design and creative campaign production.
                   </p>
                 </div>
               </div>
@@ -99,7 +99,7 @@ const About = () => {
                   <h4 className="text-white font-medium mb-1 text-sm">Lead Researcher</h4>
                   <p className="text-gray-500 mb-3 text-xs">Shekinah Travel Agency</p>
                   <p className="text-gray-400 text-sm leading-relaxed">
-                    Led research and content creation for travel marketing materials.
+                    Research, content creation, student guidance, partnership development and business initiatives.
                   </p>
                 </div>
               </div>
@@ -110,10 +110,10 @@ const About = () => {
                   2018 – 2019
                 </div>
                 <div className="md:col-span-2">
-                  <h4 className="text-white font-medium mb-1 text-sm">Intern</h4>
+                  <h4 className="text-white font-medium mb-1 text-sm">Broadcasting Intern</h4>
                   <p className="text-gray-500 mb-3 text-xs">Federal Radio Corporation of Nigeria</p>
                   <p className="text-gray-400 text-sm leading-relaxed">
-                    First role in media production. Assisted with content creation and broadcast operations.
+                    Broadcasting internship, media production and content creation support.
                   </p>
                 </div>
               </div>

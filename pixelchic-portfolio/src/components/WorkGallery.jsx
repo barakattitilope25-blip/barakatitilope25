@@ -18,7 +18,7 @@ const WorkGallery = () => {
       <div className="max-w-6xl mx-auto">
         {/* Section Header - Exactly like Sam's Work page */}
         <div className="mb-16">
-          <h2 className="text-[6rem] sm:text-[8rem] md:text-[12rem] font-bold leading-[0.85] tracking-tight text-white mb-12">
+          <h2 className="text-[3.5rem] sm:text-[6rem] md:text-[8rem] lg:text-[12rem] font-bold leading-[0.85] tracking-tight text-white mb-12">
             Work
           </h2>
 
@@ -57,7 +57,7 @@ const WorkGallery = () => {
                     onClick={() => setSelectedProject(project)}
                     className="group relative aspect-video bg-dark-800 rounded-lg overflow-hidden hover:ring-2 hover:ring-primary transition-all duration-300"
                   >
-                    {/* Video Thumbnail Preview */}
+                    {/* Video Thumbnail Preview - Show first frame */}
                     {project.videoType === 'local' ? (
                       <video
                         src={project.videoUrl}
@@ -140,6 +140,7 @@ const WorkGallery = () => {
                   autoPlay
                   className="w-full h-full"
                   src={selectedProject.videoUrl}
+                  preload="auto"
                 >
                   Your browser does not support the video tag.
                 </video>

@@ -63,7 +63,7 @@ const Footer = () => {
           {/* Social Links */}
           <div className="flex gap-6 text-sm text-gray-400">
             <a
-              href="https://linkedin.com/in/yourprofile"
+              href="https://www.linkedin.com/in/barakatolorunlogbon"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-white transition-colors"
@@ -71,7 +71,7 @@ const Footer = () => {
               LinkedIn
             </a>
             <a
-              href="https://behance.net/yourprofile"
+              href="https://www.behance.net/barakatolorunlogbon"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-white transition-colors"
@@ -79,7 +79,7 @@ const Footer = () => {
               Behance
             </a>
             <a
-              href="https://instagram.com/yourprofile"
+              href="https://www.instagram.com/pixelchic001"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-white transition-colors"

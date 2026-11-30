@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 
 const About = () => {
   const [scrollProgress, setScrollProgress] = useState(0);
+  const [imageLoaded, setImageLoaded] = useState(false);
   const sectionRef = useRef(null);
 
   useEffect(() => {
@@ -24,26 +25,42 @@ const About = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // Preload image
+  useEffect(() => {
+    const img = new Image();
+    img.src = '/passport.jpeg';
+    img.onload = () => setImageLoaded(true);
+  }, []);
+
   return (
-    <section ref={sectionRef} id="about" className="py-32 px-6 bg-dark-900 min-h-screen">
+    <section ref={sectionRef} id="about" className="py-20 md:py-32 px-4 md:px-6 bg-dark-900 min-h-screen">
       {/* Much narrower container - more minimal */}
       <div className="max-w-3xl mx-auto">
         {/* Photo with Blue Background */}
-        <div className="relative" style={{ marginBottom: '800px' }}>
-          {/* Blue Box with Photo - FULLY VISIBLE AT FIRST */}
-          <div className="relative rounded-[2.5rem] overflow-hidden bg-blue-600 aspect-[3/4]">
-            {/* IMPORTANT: Replace passport.jpeg with a version that has background removed! */}
-            {/* Use remove.bg or similar tool to remove the background first */}
+        <div className="relative" style={{ marginBottom: '600px' }}>
+          {/* Blue Box with Photo - Shows ONLY when image is loaded */}
+          <div className={`relative rounded-[2rem] md:rounded-[2.5rem] overflow-hidden aspect-[3/4] transition-all duration-500 ${
+            imageLoaded ? 'bg-blue-600' : 'bg-dark-800'
+          }`}>
+            {/* Loading skeleton - shows before image loads */}
+            {!imageLoaded && (
+              <div className="absolute inset-0 bg-gradient-to-br from-dark-800 to-dark-900 animate-pulse" />
+            )}
+            
+            {/* Image - hidden until loaded */}
             <img 
               src="/passport.jpeg" 
               alt="Barakat Titilope" 
-              className="absolute inset-0 w-full h-full object-cover object-center"
+              className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-500 ${
+                imageLoaded ? 'opacity-100' : 'opacity-0'
+              }`}
+              onLoad={() => setImageLoaded(true)}
             />
           </div>
 
           {/* Dark Card - STARTS BELOW (hidden), SLIDES UP on scroll to overlap image */}
           <div 
-            className="absolute left-0 right-0 bg-[#0f0f10] rounded-[2rem] p-10 md:p-14 shadow-2xl border border-white/5"
+            className="absolute left-0 right-0 bg-[#0f0f10] rounded-[1.5rem] md:rounded-[2rem] p-6 md:p-10 lg:p-14 shadow-2xl border border-white/5"
             style={{
               // Starts way below (out of view), slides up as you scroll
               top: `calc(100% + ${100 - (scrollProgress * 150)}px)`,
@@ -52,14 +69,14 @@ const About = () => {
             }}
           >
             {/* About Label and Heading */}
-            <p className="text-xs uppercase tracking-widest text-primary mb-6">ABOUT</p>
+            <p className="text-xs uppercase tracking-widest text-primary mb-4 md:mb-6">ABOUT</p>
             
-            <h2 className="text-[2rem] md:text-[2.5rem] font-bold text-white leading-[1.15] mb-8">
+            <h2 className="text-[1.75rem] md:text-[2.5rem] font-bold text-white leading-[1.15] mb-6 md:mb-8">
               Five years of creating visual stories through motion graphics.
             </h2>
 
             {/* About Paragraphs */}
-            <div className="space-y-5 text-base md:text-lg text-gray-400 leading-relaxed mb-16">
+            <div className="space-y-4 md:space-y-5 text-sm md:text-lg text-gray-400 leading-relaxed mb-12 md:mb-16">
               <p>
                 Since 2019 I've worked on video projects for brands, startups, and creators across multiple industries. 
                 Most projects start with raw footage and a vision that needs to come to life through editing and motion design.
@@ -73,46 +90,46 @@ const About = () => {
             </div>
 
             {/* Where I've worked */}
-            <div className="space-y-12 mb-16">
+            <div className="space-y-8 md:space-y-12 mb-12 md:mb-16">
               <h3 className="text-sm font-normal text-white">Where I've worked</h3>
               
               {/* Job 1 */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <div className="text-gray-500 text-sm">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-4">
+                <div className="text-gray-500 text-xs md:text-sm">
                   2024 – Present
                 </div>
                 <div className="md:col-span-2">
                   <h4 className="text-white font-medium mb-1 text-sm">Creative Designer</h4>
-                  <p className="text-gray-500 mb-3 text-xs">Xtreme Cre8tivity</p>
-                  <p className="text-gray-400 text-sm leading-relaxed">
+                  <p className="text-gray-500 mb-2 md:mb-3 text-xs">Xtreme Cre8tivity</p>
+                  <p className="text-gray-400 text-xs md:text-sm leading-relaxed">
                     Motion graphics, video editing, visual design and creative campaign production.
                   </p>
                 </div>
               </div>
 
               {/* Job 2 */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <div className="text-gray-500 text-sm">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-4">
+                <div className="text-gray-500 text-xs md:text-sm">
                   2019 – 2024
                 </div>
                 <div className="md:col-span-2">
                   <h4 className="text-white font-medium mb-1 text-sm">Lead Researcher</h4>
-                  <p className="text-gray-500 mb-3 text-xs">Shekinah Travel Agency</p>
-                  <p className="text-gray-400 text-sm leading-relaxed">
+                  <p className="text-gray-500 mb-2 md:mb-3 text-xs">Shekinah Travel Agency</p>
+                  <p className="text-gray-400 text-xs md:text-sm leading-relaxed">
                     Research, content creation, student guidance, partnership development and business initiatives.
                   </p>
                 </div>
               </div>
 
               {/* Job 3 */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <div className="text-gray-500 text-sm">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-4">
+                <div className="text-gray-500 text-xs md:text-sm">
                   2018 – 2019
                 </div>
                 <div className="md:col-span-2">
                   <h4 className="text-white font-medium mb-1 text-sm">Broadcasting Intern</h4>
-                  <p className="text-gray-500 mb-3 text-xs">Federal Radio Corporation of Nigeria</p>
-                  <p className="text-gray-400 text-sm leading-relaxed">
+                  <p className="text-gray-500 mb-2 md:mb-3 text-xs">Federal Radio Corporation of Nigeria</p>
+                  <p className="text-gray-400 text-xs md:text-sm leading-relaxed">
                     Broadcasting internship, media production and content creation support.
                   </p>
                 </div>
@@ -120,7 +137,7 @@ const About = () => {
             </div>
 
             {/* Tools Grid */}
-            <div className="grid grid-cols-2 md:grid-cols-3 gap-y-2 gap-x-4 text-gray-400 text-sm">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-y-2 gap-x-4 text-gray-400 text-xs md:text-sm">
               <div>Cinema 4D</div>
               <div>After Effects</div>
               <div>Illustrator</div>

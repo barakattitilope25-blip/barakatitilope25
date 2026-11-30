@@ -36,15 +36,13 @@ const About = () => {
     <section ref={sectionRef} id="about" className="py-20 md:py-32 px-4 md:px-6 bg-dark-900 min-h-screen">
       {/* Much narrower container - more minimal */}
       <div className="max-w-3xl mx-auto">
-        {/* Photo with Blue Background */}
-        <div className="relative" style={{ marginBottom: '600px' }}>
-          {/* Blue Box with Photo - Shows ONLY when image is loaded */}
-          <div className={`relative rounded-[2rem] md:rounded-[2.5rem] overflow-hidden aspect-[3/4] transition-all duration-500 ${
-            imageLoaded ? 'bg-blue-600' : 'bg-dark-800'
-          }`}>
-            {/* Loading skeleton - shows before image loads */}
+        {/* Photo with container */}
+        <div className="relative" style={{ marginBottom: '800px' }}>
+          {/* Photo container - NO BLUE, only shows photo when loaded */}
+          <div className="relative rounded-[2rem] md:rounded-[2.5rem] overflow-hidden aspect-[3/4] bg-dark-800">
+            {/* Loading skeleton - dark background while loading */}
             {!imageLoaded && (
-              <div className="absolute inset-0 bg-gradient-to-br from-dark-800 to-dark-900 animate-pulse" />
+              <div className="absolute inset-0 bg-gradient-to-br from-dark-800 via-dark-900 to-dark-800 animate-pulse" />
             )}
             
             {/* Image - hidden until loaded */}
@@ -55,6 +53,7 @@ const About = () => {
                 imageLoaded ? 'opacity-100' : 'opacity-0'
               }`}
               onLoad={() => setImageLoaded(true)}
+              loading="eager"
             />
           </div>
 

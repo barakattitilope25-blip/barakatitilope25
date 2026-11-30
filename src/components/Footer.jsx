@@ -47,7 +47,6 @@ const Footer = () => {
               opacity: 'calc(0.2 + var(--scroll-progress, 0) * 0.8)',
               transform: 'translateY(calc((1 - var(--scroll-progress, 0)) * 80px)) scale(calc(0.9 + var(--scroll-progress, 0) * 0.1))',
               transition: 'opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)',
-              filter: 'blur(calc((1 - var(--scroll-progress, 0)) * 3px))',
             }}
           >
             Barakat Titilope

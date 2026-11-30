@@ -28,8 +28,10 @@ const WorkGallery = () => {
             </p>
             
             <a
-              href="mailto:contact@pixelchic.com"
-              className="inline-flex items-center gap-2 text-gray-400 hover:text-white transition-colors group"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=barakattitilope25@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-gray-400 hover:text-white transition-colors group cursor-pointer relative z-10"
             >
               <span>Email me</span>
               <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">

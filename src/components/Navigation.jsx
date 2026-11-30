@@ -43,7 +43,7 @@ const Navigation = () => {
               WebkitBackdropFilter: isScrolled ? 'blur(24px) saturate(180%)' : 'none',
             }}
           >
-            {/* Logo - Cyan circle */}
+            {/* Logo - Cyan circle with BT */}
             <Link 
               to="/" 
               className={`rounded-full bg-cyan-400 flex items-center justify-center text-dark-900 font-bold hover:bg-cyan-300 transition-all duration-300 ${

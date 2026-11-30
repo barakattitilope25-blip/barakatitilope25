@@ -1,0 +1,4 @@
+# Vercel ignore file
+pixelchic-portfolio/
+node_modules/
+.git/

@@ -3,10 +3,10 @@ import Footer from '../components/Footer'
 const ResumePage = () => {
   return (
     <>
-      <div className="min-h-screen bg-dark-900 pt-20 xs:pt-24 sm:pt-28 pb-12 xs:pb-16 h-sm:pt-18 h-sm:pb-10 px-1 xs:px-2">
-        <div className="max-w-[98%] xl:max-w-[96%] mx-auto">
+      <div className="min-h-screen bg-dark-900 pt-20 xs:pt-24 sm:pt-28 pb-0 h-sm:pt-18 px-0">
+        <div className="w-full h-full">
           {/* Header */}
-          <div className="flex justify-end gap-2 xs:gap-3 mb-2">
+          <div className="flex justify-end gap-2 xs:gap-3 mb-2 px-4">
             <a 
               href="/cv/Barakat_Olorunlogbon_Resume.pdf" 
               download
@@ -20,10 +20,10 @@ const ResumePage = () => {
             </a>
           </div>
 
-          {/* PDF Viewer - Using iframe for better scroll control */}
+          {/* PDF Viewer - Full width and height */}
           <iframe
             src="/cv/Barakat_Olorunlogbon_Resume.pdf#toolbar=0&navpanes=0&scrollbar=1"
-            className="w-full h-[calc(100vh-120px)] xs:h-[calc(100vh-140px)] md:h-[calc(100vh-160px)] h-sm:h-[calc(100vh-100px)] min-h-[600px] xs:min-h-[700px] md:min-h-[800px] rounded-xl xs:rounded-2xl"
+            className="w-full h-[calc(100vh-100px)] xs:h-[calc(100vh-120px)] h-sm:h-[calc(100vh-90px)]"
             title="Resume PDF"
           />
         </div>

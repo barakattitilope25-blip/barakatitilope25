@@ -23,6 +23,18 @@ export default {
       backdropBlur: {
         'xl': '20px',
       },
+      screens: {
+        'xs': '375px',
+        'sm': '640px',
+        'md': '768px',
+        'lg': '1024px',
+        'xl': '1280px',
+        '2xl': '1536px',
+        // Height-based breakpoints
+        'h-sm': { 'raw': '(max-height: 700px)' },
+        'h-md': { 'raw': '(min-height: 701px) and (max-height: 900px)' },
+        'h-lg': { 'raw': '(min-height: 901px)' },
+      },
     },
   },
   plugins: [],

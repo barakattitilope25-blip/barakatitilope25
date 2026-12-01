@@ -14,16 +14,16 @@ const WorkGallery = () => {
   }, {});
 
   return (
-    <section id="work" className="py-20 px-6 bg-dark-900">
+    <section id="work" className="py-16 xs:py-20 md:py-24 h-sm:py-12 px-4 xs:px-6 bg-dark-900">
       <div className="max-w-6xl mx-auto">
         {/* Section Header - Exactly like Sam's Work page */}
-        <div className="mb-16">
-          <h2 className="text-[3.5rem] sm:text-[6rem] md:text-[8rem] lg:text-[12rem] font-bold leading-[0.85] tracking-tight text-white mb-12">
+        <div className="mb-12 xs:mb-16">
+          <h2 className="text-[3rem] xs:text-[3.5rem] sm:text-[5rem] md:text-[7rem] lg:text-[9rem] xl:text-[12rem] font-bold leading-[0.85] tracking-tight text-white mb-8 xs:mb-12">
             Work
           </h2>
 
-          <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-8 mb-16">
-            <p className="text-xl text-gray-400 leading-relaxed max-w-xl">
+          <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-6 xs:gap-8 mb-12 xs:mb-16">
+            <p className="text-base xs:text-lg md:text-xl text-gray-400 leading-relaxed max-w-xl">
               With a passion for visual storytelling that communicate clearly and capture attention. I have experience in motion graphics and I enjoy turning ideas into visually appealing content that connects with audiences. I'm always eager to learn, improve my skills, and bring fresh ideas to every project.
             </p>
             
@@ -31,10 +31,10 @@ const WorkGallery = () => {
               href="https://mail.google.com/mail/?view=cm&fs=1&to=barakattitilope25@gmail.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-gray-400 hover:text-white transition-colors group cursor-pointer relative z-10"
+              className="inline-flex items-center gap-2 text-sm xs:text-base text-gray-400 hover:text-white transition-colors group cursor-pointer relative z-10"
             >
               <span>Email me</span>
-              <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg className="w-3 h-3 xs:w-4 xs:h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
             </a>
@@ -42,17 +42,17 @@ const WorkGallery = () => {
         </div>
 
         {/* Project Categories with Collage Layout */}
-        <div className="space-y-16">
+        <div className="space-y-12 xs:space-y-16">
           {Object.entries(groupedProjects).map(([category, categoryProjects]) => (
-            <div key={category} className="space-y-6">
+            <div key={category} className="space-y-4 xs:space-y-6">
               {/* Category Title */}
-              <div className="flex items-center gap-4">
-                <h3 className="text-3xl font-bold text-white">{category}</h3>
-                <span className="text-gray-500 text-sm">({categoryProjects.length})</span>
+              <div className="flex items-center gap-3 xs:gap-4">
+                <h3 className="text-2xl xs:text-3xl font-bold text-white">{category}</h3>
+                <span className="text-gray-500 text-xs xs:text-sm">({categoryProjects.length})</span>
               </div>
 
-              {/* Collage Grid */}
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+              {/* Collage Grid - Responsive columns */}
+              <div className="grid grid-cols-1 xs:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 xs:gap-3">
                 {categoryProjects.map((project, index) => (
                   <button
                     key={project.id}
@@ -70,7 +70,7 @@ const WorkGallery = () => {
                       />
                     ) : (
                       <div className="w-full h-full bg-gradient-to-br from-primary/20 to-dark-800 flex items-center justify-center">
-                        <svg className="w-12 h-12 text-white/50" fill="currentColor" viewBox="0 0 24 24">
+                        <svg className="w-8 h-8 xs:w-10 xs:h-10 md:w-12 md:h-12 text-white/50" fill="currentColor" viewBox="0 0 24 24">
                           <path d="M8 5v14l11-7z" />
                         </svg>
                       </div>
@@ -78,22 +78,22 @@ const WorkGallery = () => {
 
                     {/* Overlay */}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                      <div className="absolute bottom-0 left-0 right-0 p-3">
-                        <p className="text-white text-xs font-medium line-clamp-2">{project.title}</p>
+                      <div className="absolute bottom-0 left-0 right-0 p-2 xs:p-3">
+                        <p className="text-white text-[10px] xs:text-xs font-medium line-clamp-2">{project.title}</p>
                       </div>
                     </div>
 
                     {/* Play Icon */}
                     <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                      <div className="bg-primary rounded-full p-3">
-                        <svg className="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                      <div className="bg-primary rounded-full p-2 xs:p-3">
+                        <svg className="w-4 h-4 xs:w-5 xs:h-5 md:w-6 md:h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
                           <path d="M8 5v14l11-7z" />
                         </svg>
                       </div>
                     </div>
 
                     {/* Project Number Badge */}
-                    <div className="absolute top-2 left-2 bg-dark-900/90 backdrop-blur-sm text-white text-[10px] font-mono px-2 py-0.5 rounded-full">
+                    <div className="absolute top-1.5 left-1.5 xs:top-2 xs:left-2 bg-dark-900/90 backdrop-blur-sm text-white text-[9px] xs:text-[10px] font-mono px-1.5 py-0.5 xs:px-2 rounded-full">
                       {String(index + 1).padStart(2, '0')}
                     </div>
                   </button>
@@ -107,18 +107,18 @@ const WorkGallery = () => {
       {/* Video Modal */}
       {selectedProject && (
         <div
-          className="fixed inset-0 z-50 bg-black/95 flex items-center justify-center p-4 md:p-6"
+          className="fixed inset-0 z-50 bg-black/95 flex items-center justify-center p-3 xs:p-4 md:p-6"
           onClick={() => setSelectedProject(null)}
         >
           <div
-            className="bg-dark-800 rounded-2xl max-w-5xl w-full max-h-[90vh] overflow-y-auto"
+            className="bg-dark-800 rounded-xl xs:rounded-2xl max-w-5xl w-full max-h-[90vh] overflow-y-auto"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header */}
-            <div className="flex justify-between items-start p-6 md:p-8 border-b border-dark-700">
-              <div className="flex-1 pr-4">
-                <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">{selectedProject.title}</h3>
-                <div className="flex flex-wrap items-center gap-3 text-sm">
+            <div className="flex justify-between items-start p-4 xs:p-6 md:p-8 border-b border-dark-700">
+              <div className="flex-1 pr-3 xs:pr-4">
+                <h3 className="text-xl xs:text-2xl md:text-3xl font-bold text-white mb-1.5 xs:mb-2">{selectedProject.title}</h3>
+                <div className="flex flex-wrap items-center gap-2 xs:gap-3 text-xs xs:text-sm">
                   <span className="text-gray-400">{selectedProject.category}</span>
                   <span className="text-gray-600">·</span>
                   <span className="text-gray-400">{selectedProject.year}</span>
@@ -128,7 +128,7 @@ const WorkGallery = () => {
                 onClick={() => setSelectedProject(null)}
                 className="text-gray-400 hover:text-white transition-colors flex-shrink-0"
               >
-                <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-6 h-6 xs:w-7 xs:h-7 md:w-8 md:h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
                 </svg>
               </button>
@@ -157,14 +157,14 @@ const WorkGallery = () => {
             </div>
 
             {/* Details */}
-            <div className="p-6 md:p-8">
-              <p className="text-gray-300 text-lg mb-6 leading-relaxed">{selectedProject.description}</p>
+            <div className="p-4 xs:p-6 md:p-8">
+              <p className="text-gray-300 text-sm xs:text-base md:text-lg mb-4 xs:mb-6 leading-relaxed">{selectedProject.description}</p>
               
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-wrap gap-1.5 xs:gap-2">
                 {selectedProject.tools.map((tool) => (
                   <span
                     key={tool}
-                    className="px-4 py-2 rounded-full bg-dark-700 text-gray-300 text-sm"
+                    className="px-3 xs:px-4 py-1.5 xs:py-2 rounded-full bg-dark-700 text-gray-300 text-xs xs:text-sm"
                   >
                     {tool}
                   </span>

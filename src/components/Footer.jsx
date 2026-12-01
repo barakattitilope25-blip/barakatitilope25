@@ -26,13 +26,13 @@ const Footer = () => {
   }, []);
 
   return (
-    <footer className="relative bg-dark-900 py-20 px-6 overflow-hidden">
+    <footer className="relative bg-dark-900 py-16 xs:py-20 h-sm:py-12 px-4 xs:px-6 overflow-hidden">
       <div className="max-w-7xl mx-auto">
         {/* Large Dotted Name - Inline with Particle Effect */}
-        <div className="mb-16">
+        <div className="mb-12 xs:mb-16">
           <h2 
             ref={nameRef}
-            className="text-[4rem] sm:text-[6rem] md:text-[8rem] lg:text-[12rem] font-bold leading-none tracking-tighter"
+            className="text-[3rem] xs:text-[4rem] sm:text-[5rem] md:text-[7rem] lg:text-[9rem] xl:text-[12rem] font-bold leading-none tracking-tighter"
             style={{
               background: `
                 radial-gradient(circle, currentColor 1.5px, transparent 1.5px),
@@ -54,13 +54,13 @@ const Footer = () => {
         </div>
 
         {/* Footer Info */}
-        <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-8 pt-8 border-t border-white/5">
-          <div className="text-sm text-gray-500">
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 xs:gap-8 pt-6 xs:pt-8 border-t border-white/5">
+          <div className="text-xs xs:text-sm text-gray-500">
             <p>© {currentYear} Barakat Titilope. Motion Graphics Designer.</p>
           </div>
 
           {/* Social Links */}
-          <div className="flex gap-6 text-sm text-gray-400">
+          <div className="flex flex-wrap gap-4 xs:gap-6 text-xs xs:text-sm text-gray-400">
             <a
               href="https://www.linkedin.com/in/barakatolorunlogbon"
               target="_blank"

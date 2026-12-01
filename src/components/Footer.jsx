@@ -32,7 +32,7 @@ const Footer = () => {
         <div className="mb-12 xs:mb-16">
           <h2 
             ref={nameRef}
-            className="text-[2.5rem] xs:text-[3.5rem] sm:text-[4.5rem] md:text-[6rem] lg:text-[8rem] xl:text-[10rem] font-bold leading-none tracking-tighter whitespace-nowrap"
+            className="text-[4rem] xs:text-[5rem] sm:text-[6rem] md:text-[8rem] lg:text-[10rem] xl:text-[12rem] font-bold leading-none tracking-tighter whitespace-nowrap"
             style={{
               background: `
                 radial-gradient(circle, currentColor 1.5px, transparent 1.5px),

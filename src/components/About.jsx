@@ -68,7 +68,7 @@ const About = () => {
             }}
           >
             {/* About Label and Heading */}
-            <p className="text-[10px] xs:text-xs uppercase tracking-widest text-primary mb-3 xs:mb-4 md:mb-6">ABOUT</p>
+            <p className="text-xs xs:text-sm uppercase tracking-widest text-primary mb-3 xs:mb-4 md:mb-6">ABOUT</p>
             
             <h2 className="text-[1.5rem] xs:text-[1.75rem] md:text-[2.5rem] font-bold text-white leading-[1.15] mb-5 xs:mb-6 md:mb-8">
               Five years of creating visual stories through motion graphics.
@@ -90,7 +90,7 @@ const About = () => {
 
             {/* Where I've worked */}
             <div className="space-y-6 xs:space-y-8 md:space-y-12 mb-10 xs:mb-12 md:mb-16">
-              <h3 className="text-xs xs:text-sm font-normal text-white">Where I've worked</h3>
+              <h3 className="text-xs xs:text-sm uppercase tracking-widest text-primary font-normal">WHERE I'VE WORKED</h3>
               
               {/* Job 1 */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-2 xs:gap-3 md:gap-4">
@@ -137,9 +137,6 @@ const About = () => {
 
             {/* Tools Grid */}
             <div className="grid grid-cols-2 md:grid-cols-3 gap-y-1.5 xs:gap-y-2 gap-x-3 xs:gap-x-4 text-gray-400 text-[11px] xs:text-xs md:text-sm">
-              <div>Cinema 4D</div>
-              <div>After Effects</div>
-              <div>Illustrator</div>
               <div>CorelDRAW</div>
               <div>Premiere Pro</div>
               <div>Photoshop</div>

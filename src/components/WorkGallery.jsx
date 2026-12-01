@@ -14,16 +14,16 @@ const WorkGallery = () => {
   }, {});
 
   return (
-    <section id="work" className="py-8 xs:py-10 md:py-16 h-sm:py-8 px-4 xs:px-6 bg-dark-900">
+    <section id="work" className="py-6 xs:py-8 md:py-14 h-sm:py-6 px-4 xs:px-6 bg-dark-900">
       <div className="max-w-6xl mx-auto">
         {/* Section Header - Exactly like Sam's Work page */}
-        <div className="mb-6 xs:mb-8 md:mb-12">
-          <h2 className="text-[2.5rem] xs:text-[3rem] sm:text-[4rem] md:text-[7rem] lg:text-[9rem] xl:text-[12rem] font-bold leading-[0.85] tracking-tight text-white mb-4 xs:mb-6 md:mb-10">
+        <div className="mb-5 xs:mb-6 md:mb-10">
+          <h2 className="text-[3rem] xs:text-[4rem] sm:text-[5rem] md:text-[7rem] lg:text-[9rem] xl:text-[11rem] font-bold leading-[0.9] tracking-tight text-white mb-3 xs:mb-4 md:mb-8">
             Work
           </h2>
 
-          <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-3 xs:gap-4 md:gap-8 mb-6 xs:mb-8 md:mb-12">
-            <p className="text-sm xs:text-base md:text-xl text-gray-400 leading-relaxed max-w-xl">
+          <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-3 xs:gap-4 md:gap-6 mb-5 xs:mb-6 md:mb-10">
+            <p className="text-xs xs:text-sm md:text-lg text-gray-400 leading-relaxed max-w-xl">
               With a passion for visual storytelling that communicate clearly and capture attention. I have experience in motion graphics and I enjoy turning ideas into visually appealing content that connects with audiences. I'm always eager to learn, improve my skills, and bring fresh ideas to every project.
             </p>
             
@@ -31,7 +31,7 @@ const WorkGallery = () => {
               href="https://mail.google.com/mail/?view=cm&fs=1&to=barakattitilope25@gmail.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-sm xs:text-base text-gray-400 hover:text-white transition-colors group cursor-pointer relative z-10"
+              className="inline-flex items-center gap-2 text-xs xs:text-sm text-gray-400 hover:text-white transition-colors group cursor-pointer relative z-10 flex-shrink-0"
             >
               <span>Email me</span>
               <svg className="w-3 h-3 xs:w-4 xs:h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -42,17 +42,17 @@ const WorkGallery = () => {
         </div>
 
         {/* Project Categories with Collage Layout */}
-        <div className="space-y-12 xs:space-y-16">
+        <div className="space-y-8 xs:space-y-10 md:space-y-14">
           {Object.entries(groupedProjects).map(([category, categoryProjects]) => (
-            <div key={category} className="space-y-4 xs:space-y-6">
+            <div key={category} className="space-y-3 xs:space-y-4 md:space-y-5">
               {/* Category Title */}
-              <div className="flex items-center gap-3 xs:gap-4">
-                <h3 className="text-2xl xs:text-3xl font-bold text-white">{category}</h3>
-                <span className="text-gray-500 text-xs xs:text-sm">({categoryProjects.length})</span>
+              <div className="flex items-center gap-2 xs:gap-3">
+                <h3 className="text-lg xs:text-xl md:text-2xl font-bold text-white">{category}</h3>
+                <span className="text-gray-500 text-[10px] xs:text-xs md:text-sm">({categoryProjects.length})</span>
               </div>
 
               {/* Collage Grid - Medium-sized items */}
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-5 gap-3 md:gap-4">
+              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-5 gap-2 xs:gap-3 md:gap-4">
                 {categoryProjects.map((project, index) => (
                   <button
                     key={project.id}

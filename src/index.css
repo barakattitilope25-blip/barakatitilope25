@@ -10,6 +10,14 @@
   body {
     @apply bg-dark-900 text-white antialiased;
     position: relative;
+    overflow-y: scroll;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE and Edge */
+  }
+
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  body::-webkit-scrollbar {
+    display: none;
   }
 
   /* Noise texture overlay - exactly like Sam Ortega's site */

@@ -3,7 +3,7 @@ import Footer from '../components/Footer'
 const ResumePage = () => {
   return (
     <>
-      <div className="min-h-screen bg-dark-900 pt-20 xs:pt-24 sm:pt-28 pb-0 h-sm:pt-18 px-0">
+      <div className="min-h-screen bg-black pt-20 xs:pt-24 sm:pt-28 pb-0 h-sm:pt-18 px-0">
         <div className="w-full h-full">
           {/* Header */}
           <div className="flex justify-end gap-2 xs:gap-3 mb-2 px-4">

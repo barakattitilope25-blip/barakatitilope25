@@ -21,13 +21,11 @@ const ResumePage = () => {
           </div>
 
           {/* PDF Viewer - Using iframe for better scroll control */}
-          <div className="bg-dark-800 rounded-xl xs:rounded-2xl overflow-hidden border border-white/10">
-            <iframe
-              src="/cv/Barakat_Olorunlogbon_Resume.pdf#toolbar=0&navpanes=0&scrollbar=1"
-              className="w-full h-[calc(100vh-120px)] xs:h-[calc(100vh-140px)] md:h-[calc(100vh-160px)] h-sm:h-[calc(100vh-100px)] min-h-[600px] xs:min-h-[700px] md:min-h-[800px]"
-              title="Resume PDF"
-            />
-          </div>
+          <iframe
+            src="/cv/Barakat_Olorunlogbon_Resume.pdf#toolbar=0&navpanes=0&scrollbar=1"
+            className="w-full h-[calc(100vh-120px)] xs:h-[calc(100vh-140px)] md:h-[calc(100vh-160px)] h-sm:h-[calc(100vh-100px)] min-h-[600px] xs:min-h-[700px] md:min-h-[800px] rounded-xl xs:rounded-2xl"
+            title="Resume PDF"
+          />
         </div>
       </div>
       <Footer />

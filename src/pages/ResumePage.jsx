@@ -21,11 +21,14 @@ const ResumePage = () => {
           </div>
 
           {/* PDF Viewer - Full width and height */}
-          <iframe
-            src="/cv/Barakat_Olorunlogbon_Resume.pdf#toolbar=0&navpanes=0&scrollbar=1"
-            className="w-full h-[calc(100vh-100px)] xs:h-[calc(100vh-120px)] h-sm:h-[calc(100vh-90px)]"
-            title="Resume PDF"
-          />
+          <div className="w-full h-[calc(100vh-100px)] xs:h-[calc(100vh-120px)] h-sm:h-[calc(100vh-90px)] bg-black">
+            <iframe
+              src="/cv/Barakat_Olorunlogbon_Resume.pdf#toolbar=0&navpanes=0&scrollbar=1"
+              className="w-full h-full bg-black"
+              title="Resume PDF"
+              style={{ backgroundColor: '#000000' }}
+            />
+          </div>
         </div>
       </div>
       <Footer />

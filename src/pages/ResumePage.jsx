@@ -3,10 +3,10 @@ import Footer from '../components/Footer'
 const ResumePage = () => {
   return (
     <>
-      <div className="min-h-screen bg-black pt-20 xs:pt-24 sm:pt-28 pb-0 h-sm:pt-18 px-0">
-        <div className="w-full h-full">
+      <div className="min-h-screen bg-black pt-20 xs:pt-24 sm:pt-28 h-sm:pt-18 px-0">
+        <div className="w-full">
           {/* Header */}
-          <div className="flex justify-end gap-2 xs:gap-3 mb-2 px-4">
+          <div className="flex justify-end gap-2 xs:gap-3 mb-4 px-4">
             <a 
               href="/cv/Barakat_Olorunlogbon_Resume.pdf" 
               download
@@ -20,14 +20,21 @@ const ResumePage = () => {
             </a>
           </div>
 
-          {/* PDF Viewer - Full width and height */}
-          <div className="w-full h-[calc(100vh-100px)] xs:h-[calc(100vh-120px)] h-sm:h-[calc(100vh-90px)] bg-black">
-            <iframe
-              src="/cv/Barakat_Olorunlogbon_Resume.pdf#toolbar=0&navpanes=0&scrollbar=1"
-              className="w-full h-full bg-black"
-              title="Resume PDF"
-              style={{ backgroundColor: '#000000' }}
-            />
+          {/* PDF Viewer - Embedded as image that scrolls with page */}
+          <div className="w-full flex justify-center bg-black pb-8">
+            <object
+              data="/cv/Barakat_Olorunlogbon_Resume.pdf#view=FitH"
+              type="application/pdf"
+              className="w-full max-w-4xl"
+              style={{ height: '297mm' }}
+            >
+              <embed
+                src="/cv/Barakat_Olorunlogbon_Resume.pdf#view=FitH"
+                type="application/pdf"
+                className="w-full max-w-4xl"
+                style={{ height: '297mm' }}
+              />
+            </object>
           </div>
         </div>
       </div>

@@ -37,7 +37,7 @@ const About = () => {
       {/* Much narrower container - more minimal */}
       <div className="max-w-3xl mx-auto">
         {/* Photo with container */}
-        <div className="relative mb-[250px] xs:mb-[350px] md:mb-[550px] lg:mb-[750px]">
+        <div className="relative mb-[400px] xs:mb-[500px] md:mb-[600px] lg:mb-[800px]">
           {/* Photo container - NO BLUE, only shows photo when loaded */}
           <div className="relative rounded-[1.5rem] xs:rounded-[2rem] md:rounded-[2.5rem] overflow-hidden aspect-[3/4] bg-dark-800">
             {/* Loading skeleton - dark background while loading */}
@@ -59,7 +59,7 @@ const About = () => {
 
           {/* Dark Card - STARTS BELOW (hidden), SLIDES UP on scroll to overlap image */}
           <div 
-            className="absolute left-0 right-0 bg-[#0f0f10] rounded-[1.25rem] xs:rounded-[1.5rem] md:rounded-[2rem] p-4 xs:p-5 md:p-8 lg:p-12 shadow-2xl border border-white/5"
+            className="absolute left-0 right-0 bg-[#0f0f10] rounded-[1.25rem] xs:rounded-[1.5rem] md:rounded-[2rem] p-4 xs:p-5 md:p-8 lg:p-12 pb-8 xs:pb-10 md:pb-12 shadow-2xl border border-white/5"
             style={{
               // Starts way below (out of view), slides up as you scroll
               top: `calc(100% + ${100 - (scrollProgress * 150)}px)`,

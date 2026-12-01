@@ -134,13 +134,6 @@ const About = () => {
                 </div>
               </div>
             </div>
-
-            {/* Tools Grid */}
-            <div className="grid grid-cols-2 md:grid-cols-3 gap-y-1.5 xs:gap-y-2 gap-x-3 xs:gap-x-4 text-gray-400 text-[11px] xs:text-xs md:text-sm">
-              <div>CorelDRAW</div>
-              <div>Premiere Pro</div>
-              <div>Photoshop</div>
-            </div>
           </div>
         </div>
       </div>

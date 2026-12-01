@@ -1,9 +1,9 @@
 const Hero = () => {
   return (
-    <section className="relative bg-dark-900 px-4 xs:px-6 md:px-8 lg:px-12 pt-28 xs:pt-32 sm:pt-36 md:pt-40 h-sm:pt-24 pb-16 xs:pb-20 md:pb-24 h-sm:pb-12 min-h-[calc(100vh-5rem)] h-sm:min-h-[calc(100vh-3rem)] flex items-center">
+    <section className="relative bg-dark-900 px-4 xs:px-6 md:px-8 lg:px-12 pt-24 xs:pt-28 md:pt-32 h-sm:pt-20 pb-12 xs:pb-16 md:pb-20 h-sm:pb-10">
       <div className="max-w-7xl mx-auto w-full">
         {/* Introduction - Like Xabed reference */}
-        <div className="mb-6 xs:mb-8">
+        <div className="mb-6 xs:mb-8 md:mb-10">
           <p className="text-base xs:text-lg sm:text-xl md:text-2xl text-gray-400 mb-2 xs:mb-3">HI, I AM BARAKAT.</p>
           <h1 className="text-[2.5rem] xs:text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-[7rem] font-bold text-white leading-[1.1] mb-4 xs:mb-6">
             A Motion Graphics<br />Designer
@@ -14,7 +14,7 @@ const Hero = () => {
         </div>
         
         {/* Download CV Button */}
-        <div className="mt-8 xs:mt-10 md:mt-12">
+        <div className="mt-6 xs:mt-8 md:mt-10">
           <a 
             href="/cv/Barakat_Olorunlogbon_Resume.pdf" 
             download

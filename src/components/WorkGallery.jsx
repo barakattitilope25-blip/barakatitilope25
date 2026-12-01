@@ -14,15 +14,15 @@ const WorkGallery = () => {
   }, {});
 
   return (
-    <section id="work" className="py-16 xs:py-20 md:py-24 h-sm:py-12 px-4 xs:px-6 bg-dark-900">
+    <section id="work" className="py-10 xs:py-12 md:py-16 h-sm:py-8 px-4 xs:px-6 bg-dark-900">
       <div className="max-w-6xl mx-auto">
         {/* Section Header - Exactly like Sam's Work page */}
-        <div className="mb-12 xs:mb-16">
-          <h2 className="text-[3rem] xs:text-[3.5rem] sm:text-[5rem] md:text-[7rem] lg:text-[9rem] xl:text-[12rem] font-bold leading-[0.85] tracking-tight text-white mb-8 xs:mb-12">
+        <div className="mb-8 xs:mb-10 md:mb-12">
+          <h2 className="text-[3rem] xs:text-[3.5rem] sm:text-[5rem] md:text-[7rem] lg:text-[9rem] xl:text-[12rem] font-bold leading-[0.85] tracking-tight text-white mb-6 xs:mb-8 md:mb-10">
             Work
           </h2>
 
-          <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-6 xs:gap-8 mb-12 xs:mb-16">
+          <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 xs:gap-6 md:gap-8 mb-8 xs:mb-10 md:mb-12">
             <p className="text-base xs:text-lg md:text-xl text-gray-400 leading-relaxed max-w-xl">
               With a passion for visual storytelling that communicate clearly and capture attention. I have experience in motion graphics and I enjoy turning ideas into visually appealing content that connects with audiences. I'm always eager to learn, improve my skills, and bring fresh ideas to every project.
             </p>

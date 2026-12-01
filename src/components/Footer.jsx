@@ -29,10 +29,10 @@ const Footer = () => {
     <footer className="relative bg-dark-900 py-16 xs:py-20 h-sm:py-12 px-4 xs:px-6 overflow-hidden">
       <div className="max-w-7xl mx-auto">
         {/* Large Dotted Name - Inline with Particle Effect */}
-        <div className="mb-12 xs:mb-16">
+        <div className="mb-12 xs:mb-16 overflow-x-hidden">
           <h2 
             ref={nameRef}
-            className="text-[3rem] xs:text-[4rem] sm:text-[5rem] md:text-[7rem] lg:text-[9rem] xl:text-[12rem] font-bold leading-none tracking-tighter"
+            className="text-[2.5rem] xs:text-[3.5rem] sm:text-[4.5rem] md:text-[6rem] lg:text-[8rem] xl:text-[10rem] font-bold leading-none tracking-tighter whitespace-nowrap"
             style={{
               background: `
                 radial-gradient(circle, currentColor 1.5px, transparent 1.5px),

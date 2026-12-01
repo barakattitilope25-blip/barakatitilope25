@@ -47,7 +47,7 @@ const About = () => {
             
             {/* Image - hidden until loaded */}
             <img 
-              src="/logo.jpeg" 
+              src="/passport.jpeg" 
               alt="Barakat Titilope" 
               className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-500 ${
                 imageLoaded ? 'opacity-100' : 'opacity-0'

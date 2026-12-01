@@ -43,14 +43,18 @@ const Navigation = () => {
               WebkitBackdropFilter: isScrolled ? 'blur(24px) saturate(180%)' : 'none',
             }}
           >
-            {/* Logo - Cyan circle with BT */}
+            {/* Logo - Profile Image */}
             <Link 
               to="/" 
-              className={`rounded-full bg-cyan-400 flex items-center justify-center text-dark-900 font-bold hover:bg-cyan-300 transition-all duration-300 ${
-                isScrolled ? 'w-8 h-8 xs:w-9 xs:h-9 text-xs xs:text-sm' : 'w-10 h-10 xs:w-11 xs:h-11 text-sm xs:text-base'
+              className={`rounded-full overflow-hidden hover:opacity-80 transition-all duration-300 ${
+                isScrolled ? 'w-8 h-8 xs:w-9 xs:h-9' : 'w-10 h-10 xs:w-11 xs:h-11'
               }`}
             >
-              <span className="font-bold">BT</span>
+              <img 
+                src="/logo.jpeg" 
+                alt="BT Logo" 
+                className="w-full h-full object-cover"
+              />
             </Link>
 
             {/* Desktop Navigation */}

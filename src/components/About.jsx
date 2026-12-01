@@ -28,7 +28,7 @@ const About = () => {
   // Preload image
   useEffect(() => {
     const img = new Image();
-    img.src = '/passport.jpeg';
+    img.src = '/logo.jpeg';
     img.onload = () => setImageLoaded(true);
   }, []);
 
@@ -47,7 +47,7 @@ const About = () => {
             
             {/* Image - hidden until loaded */}
             <img 
-              src="/passport.jpeg" 
+              src="/logo.jpeg" 
               alt="Barakat Titilope" 
               className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-500 ${
                 imageLoaded ? 'opacity-100' : 'opacity-0'

@@ -28,7 +28,7 @@ const About = () => {
   // Preload image
   useEffect(() => {
     const img = new Image();
-    img.src = '/logo.jpeg';
+    img.src = '/passport.jpeg';
     img.onload = () => setImageLoaded(true);
   }, []);
 
@@ -37,7 +37,7 @@ const About = () => {
       {/* Much narrower container - more minimal */}
       <div className="max-w-3xl mx-auto">
         {/* Photo with container */}
-        <div className="relative" style={{ marginBottom: '400px xs:600px md:800px' }}>
+        <div className="relative mb-[400px] xs:mb-[600px] md:mb-[800px]">
           {/* Photo container - NO BLUE, only shows photo when loaded */}
           <div className="relative rounded-[1.5rem] xs:rounded-[2rem] md:rounded-[2.5rem] overflow-hidden aspect-[3/4] bg-dark-800">
             {/* Loading skeleton - dark background while loading */}

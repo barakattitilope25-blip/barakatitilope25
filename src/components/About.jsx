@@ -68,14 +68,14 @@ const About = () => {
             }}
           >
             {/* About Label and Heading */}
-            <p className="text-[10px] xs:text-xs uppercase tracking-widest text-primary mb-2 xs:mb-3 md:mb-5">ABOUT</p>
+            <p className="text-xs xs:text-sm uppercase tracking-widest text-primary mb-2 xs:mb-3 md:mb-5">ABOUT</p>
             
-            <h2 className="text-[1.1rem] xs:text-[1.35rem] md:text-[1.75rem] lg:text-[2.25rem] font-bold text-white leading-[1.15] mb-3 xs:mb-4 md:mb-6">
+            <h2 className="text-[1.35rem] xs:text-[1.65rem] md:text-[2rem] lg:text-[2.5rem] font-bold text-white leading-[1.15] mb-4 xs:mb-5 md:mb-6">
               Creating visual stories through motion graphics.
             </h2>
 
             {/* About Paragraphs */}
-            <div className="space-y-2.5 xs:space-y-3 md:space-y-4 text-[11px] xs:text-xs md:text-sm lg:text-base text-gray-400 leading-relaxed mb-6 xs:mb-8 md:mb-12">
+            <div className="space-y-3 xs:space-y-3.5 md:space-y-4 text-[13px] xs:text-sm md:text-base lg:text-lg text-gray-400 leading-relaxed mb-6 xs:mb-8 md:mb-12">
               <p>
                 I've worked on video projects for brands, startups, and creators across multiple industries. Most projects start with raw footage and a vision that needs to come to life through editing and motion design.
               </p>
@@ -86,46 +86,46 @@ const About = () => {
             </div>
 
             {/* Where I've worked */}
-            <div className="space-y-4 xs:space-y-5 md:space-y-7 lg:space-y-10 mb-6 xs:mb-8 md:mb-12">
-              <h3 className="text-[10px] xs:text-xs uppercase tracking-widest text-primary font-normal">WHERE I'VE WORKED</h3>
+            <div className="space-y-5 xs:space-y-6 md:space-y-7 lg:space-y-10 mb-6 xs:mb-8 md:mb-12">
+              <h3 className="text-xs xs:text-sm uppercase tracking-widest text-primary font-normal">WHERE I'VE WORKED</h3>
               
               {/* Job 1 */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-1.5 xs:gap-2 md:gap-3">
-                <div className="text-gray-500 text-[10px] xs:text-[11px] md:text-xs">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-2 xs:gap-2.5 md:gap-3">
+                <div className="text-gray-500 text-xs xs:text-sm md:text-sm">
                   2024 – Present
                 </div>
                 <div className="md:col-span-2">
-                  <h4 className="text-white font-medium mb-0.5 xs:mb-1 text-[11px] xs:text-xs md:text-sm">Creative Designer</h4>
-                  <p className="text-gray-500 mb-1 xs:mb-1.5 md:mb-2 text-[10px] xs:text-[11px]">Xtreme Cre8tivity</p>
-                  <p className="text-gray-400 text-[10px] xs:text-[11px] md:text-xs leading-relaxed">
+                  <h4 className="text-white font-medium mb-1 text-sm xs:text-base md:text-base">Creative Designer</h4>
+                  <p className="text-gray-500 mb-1.5 xs:mb-2 text-xs xs:text-sm">Xtreme Cre8tivity</p>
+                  <p className="text-gray-400 text-xs xs:text-sm md:text-sm leading-relaxed">
                     Motion graphics, video editing, visual design and creative campaign production.
                   </p>
                 </div>
               </div>
 
               {/* Job 2 */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-1.5 xs:gap-2 md:gap-3">
-                <div className="text-gray-500 text-[10px] xs:text-[11px] md:text-xs">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-2 xs:gap-2.5 md:gap-3">
+                <div className="text-gray-500 text-xs xs:text-sm md:text-sm">
                   2019 – 2024
                 </div>
                 <div className="md:col-span-2">
-                  <h4 className="text-white font-medium mb-0.5 xs:mb-1 text-[11px] xs:text-xs md:text-sm">Lead Researcher</h4>
-                  <p className="text-gray-500 mb-1 xs:mb-1.5 md:mb-2 text-[10px] xs:text-[11px]">Shekinah Travel Agency</p>
-                  <p className="text-gray-400 text-[10px] xs:text-[11px] md:text-xs leading-relaxed">
+                  <h4 className="text-white font-medium mb-1 text-sm xs:text-base md:text-base">Lead Researcher</h4>
+                  <p className="text-gray-500 mb-1.5 xs:mb-2 text-xs xs:text-sm">Shekinah Travel Agency</p>
+                  <p className="text-gray-400 text-xs xs:text-sm md:text-sm leading-relaxed">
                     Research, content creation, student guidance, partnership development and business initiatives.
                   </p>
                 </div>
               </div>
 
               {/* Job 3 */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-1.5 xs:gap-2 md:gap-3">
-                <div className="text-gray-500 text-[10px] xs:text-[11px] md:text-xs">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-2 xs:gap-2.5 md:gap-3">
+                <div className="text-gray-500 text-xs xs:text-sm md:text-sm">
                   2018 – 2019
                 </div>
                 <div className="md:col-span-2">
-                  <h4 className="text-white font-medium mb-0.5 xs:mb-1 text-[11px] xs:text-xs md:text-sm">Broadcasting Intern</h4>
-                  <p className="text-gray-500 mb-1 xs:mb-1.5 md:mb-2 text-[10px] xs:text-[11px]">Federal Radio Corporation of Nigeria</p>
-                  <p className="text-gray-400 text-[10px] xs:text-[11px] md:text-xs leading-relaxed">
+                  <h4 className="text-white font-medium mb-1 text-sm xs:text-base md:text-base">Broadcasting Intern</h4>
+                  <p className="text-gray-500 mb-1.5 xs:mb-2 text-xs xs:text-sm">Federal Radio Corporation of Nigeria</p>
+                  <p className="text-gray-400 text-xs xs:text-sm md:text-sm leading-relaxed">
                     Broadcasting internship, media production and content creation support.
                   </p>
                 </div>

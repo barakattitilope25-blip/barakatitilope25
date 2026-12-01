@@ -22,13 +22,18 @@ const ResumePage = () => {
 
           {/* PDF Display - Full height, scrolls with page */}
           <div className="w-full bg-white rounded-md xs:rounded-lg overflow-hidden shadow-2xl mb-4 xs:mb-6">
-            <iframe
-              src="/cv/Barakat_Olorunlogbon_Resume.pdf#view=FitH&toolbar=0&navpanes=0&scrollbar=0&zoom=100"
+            <object
+              data="/cv/Barakat_Olorunlogbon_Resume.pdf#view=FitH&toolbar=0"
+              type="application/pdf"
               className="w-full h-[calc(100vh-120px)] xs:h-[calc(100vh-140px)] md:h-[1100px]"
               style={{ minHeight: '500px' }}
-              title="Resume PDF"
-              scrolling="no"
-            />
+            >
+              <embed
+                src="/cv/Barakat_Olorunlogbon_Resume.pdf#view=FitH&toolbar=0"
+                type="application/pdf"
+                className="w-full h-full"
+              />
+            </object>
           </div>
         </div>
       </div>

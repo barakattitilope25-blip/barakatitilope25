@@ -71,20 +71,17 @@ const About = () => {
             <p className="text-xs xs:text-sm uppercase tracking-widest text-primary mb-3 xs:mb-4 md:mb-6">ABOUT</p>
             
             <h2 className="text-[1.5rem] xs:text-[1.75rem] md:text-[2.5rem] font-bold text-white leading-[1.15] mb-5 xs:mb-6 md:mb-8">
-              Five years of creating visual stories through motion graphics.
+              Creating visual stories through motion graphics.
             </h2>
 
             {/* About Paragraphs */}
             <div className="space-y-3 xs:space-y-4 md:space-y-5 text-xs xs:text-sm md:text-base lg:text-lg text-gray-400 leading-relaxed mb-10 xs:mb-12 md:mb-16">
               <p>
-                Since 2019 I've worked on video projects for brands, startups, and creators across multiple industries. 
-                Most projects start with raw footage and a vision that needs to come to life through editing and motion design.
+                I've worked on video projects for brands, startups, and creators across multiple industries. Most projects start with raw footage and a vision that needs to come to life through editing and motion design.
               </p>
 
               <p>
-                I handle the complete workflow: editing timelines, creating motion graphics, color grading, 
-                and delivering the final product. Because one person does it all, the creative vision stays 
-                consistent from rough cut to final export.
+                I handle the complete workflow: editing timelines, creating motion graphics, color grading, and delivering the final product. The creative vision stays consistent from rough cut to final export.
               </p>
             </div>
 

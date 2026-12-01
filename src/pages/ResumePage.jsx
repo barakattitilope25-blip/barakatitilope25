@@ -6,7 +6,7 @@ const ResumePage = () => {
       <div className="min-h-screen bg-dark-900 pt-24 xs:pt-28 sm:pt-32 pb-16 xs:pb-20 h-sm:pt-20 h-sm:pb-12 px-2 xs:px-3 md:px-4">
         <div className="max-w-[95%] xl:max-w-[90%] mx-auto">
           {/* Header */}
-          <div className="flex justify-end gap-2 xs:gap-3 mb-6 xs:mb-8">
+          <div className="flex justify-end gap-2 xs:gap-3 mb-3 xs:mb-4">
             <a 
               href="/cv/Barakat_Olorunlogbon_Resume.pdf" 
               download
@@ -20,47 +20,13 @@ const ResumePage = () => {
             </a>
           </div>
 
-          {/* PDF Viewer - Using object tag for better compatibility */}
+          {/* PDF Viewer - Using iframe for better scroll control */}
           <div className="bg-dark-800 rounded-xl xs:rounded-2xl overflow-hidden border border-white/10">
-            <object
-              data="/cv/Barakat_Olorunlogbon_Resume.pdf#toolbar=1&navpanes=0&scrollbar=1"
-              type="application/pdf"
-              className="w-full h-[calc(100vh-160px)] xs:h-[calc(100vh-180px)] md:h-[calc(100vh-200px)] h-sm:h-[calc(100vh-140px)] min-h-[600px] xs:min-h-[700px] md:min-h-[800px]"
-            >
-              {/* Fallback for browsers that don't support object tag */}
-              <div className="bg-white/5 backdrop-blur-xl p-6 xs:p-8 md:p-12 text-center h-[600px] xs:h-[700px] md:h-[800px] flex flex-col items-center justify-center">
-                <svg className="w-16 h-16 xs:w-20 xs:h-20 md:w-24 md:h-24 mx-auto text-primary mb-4 xs:mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                </svg>
-                <h3 className="text-xl xs:text-2xl md:text-3xl text-white font-semibold mb-2 xs:mb-3">Resume / CV</h3>
-                <p className="text-gray-400 text-xs xs:text-sm md:text-base mb-5 xs:mb-6">Your browser cannot display the PDF</p>
-                
-                <div className="flex flex-col sm:flex-row gap-3 xs:gap-4 w-full max-w-sm">
-                  <a 
-                    href="/cv/Barakat_Olorunlogbon_Resume.pdf" 
-                    download
-                    className="inline-flex items-center justify-center gap-2 xs:gap-3 px-6 xs:px-8 py-3 xs:py-4 bg-primary rounded-xl text-white text-sm xs:text-base font-medium hover:bg-primary/90 transition-all duration-300"
-                  >
-                    <svg className="w-4 h-4 xs:w-5 xs:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                    </svg>
-                    Download PDF
-                  </a>
-                  
-                  <a 
-                    href="/cv/Barakat_Olorunlogbon_Resume.pdf" 
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 xs:gap-3 px-6 xs:px-8 py-3 xs:py-4 bg-white/10 backdrop-blur-xl border border-white/10 rounded-xl text-white text-sm xs:text-base font-medium hover:bg-white/20 transition-all duration-300"
-                  >
-                    <svg className="w-4 h-4 xs:w-5 xs:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                    </svg>
-                    Open in New Tab
-                  </a>
-                </div>
-              </div>
-            </object>
+            <iframe
+              src="/cv/Barakat_Olorunlogbon_Resume.pdf#toolbar=0&navpanes=0&scrollbar=1"
+              className="w-full h-[calc(100vh-140px)] xs:h-[calc(100vh-160px)] md:h-[calc(100vh-180px)] h-sm:h-[calc(100vh-120px)] min-h-[600px] xs:min-h-[700px] md:min-h-[800px]"
+              title="Resume PDF"
+            />
           </div>
         </div>
       </div>

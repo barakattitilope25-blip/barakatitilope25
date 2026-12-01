@@ -12,7 +12,7 @@ const Explorations = () => {
         {/* Section Header */}
         <div className="text-center mb-16">
           <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6">
-            MADE FOR FUN.
+            MADE FOR FUN
           </h2>
           <p className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto">
             3D renders, illustration and material studies from the evenings between client work.

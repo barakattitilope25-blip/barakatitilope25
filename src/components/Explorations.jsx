@@ -11,9 +11,8 @@ const Explorations = () => {
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <p className="text-xs uppercase tracking-widest text-gray-500 mb-4">EXPLORATIONS</p>
           <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6">
-            Made for fun.
+            MADE FOR FUN.
           </h2>
           <p className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto">
             3D renders, illustration and material studies from the evenings between client work.

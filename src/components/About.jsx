@@ -33,11 +33,11 @@ const About = () => {
   }, []);
 
   return (
-    <section ref={sectionRef} id="about" className="py-16 xs:py-20 md:py-24 lg:py-32 h-sm:py-12 px-4 xs:px-6 bg-dark-900 min-h-screen">
+    <section ref={sectionRef} id="about" className="py-12 xs:py-16 md:py-24 lg:py-32 h-sm:py-10 px-4 xs:px-6 bg-dark-900 min-h-screen">
       {/* Much narrower container - more minimal */}
       <div className="max-w-3xl mx-auto">
         {/* Photo with container */}
-        <div className="relative mb-[400px] xs:mb-[600px] md:mb-[800px]">
+        <div className="relative mb-[300px] xs:mb-[400px] md:mb-[600px] lg:mb-[800px]">
           {/* Photo container - NO BLUE, only shows photo when loaded */}
           <div className="relative rounded-[1.5rem] xs:rounded-[2rem] md:rounded-[2.5rem] overflow-hidden aspect-[3/4] bg-dark-800">
             {/* Loading skeleton - dark background while loading */}
@@ -70,12 +70,12 @@ const About = () => {
             {/* About Label and Heading */}
             <p className="text-xs xs:text-sm uppercase tracking-widest text-primary mb-3 xs:mb-4 md:mb-6">ABOUT</p>
             
-            <h2 className="text-[1.5rem] xs:text-[1.75rem] md:text-[2.5rem] font-bold text-white leading-[1.15] mb-5 xs:mb-6 md:mb-8">
+            <h2 className="text-[1.25rem] xs:text-[1.5rem] md:text-[2rem] lg:text-[2.5rem] font-bold text-white leading-[1.15] mb-4 xs:mb-5 md:mb-8">
               Creating visual stories through motion graphics.
             </h2>
 
             {/* About Paragraphs */}
-            <div className="space-y-3 xs:space-y-4 md:space-y-5 text-xs xs:text-sm md:text-base lg:text-lg text-gray-400 leading-relaxed mb-10 xs:mb-12 md:mb-16">
+            <div className="space-y-3 xs:space-y-4 md:space-y-5 text-xs xs:text-sm md:text-base lg:text-lg text-gray-400 leading-relaxed mb-8 xs:mb-10 md:mb-16">
               <p>
                 I've worked on video projects for brands, startups, and creators across multiple industries. Most projects start with raw footage and a vision that needs to come to life through editing and motion design.
               </p>
@@ -86,7 +86,7 @@ const About = () => {
             </div>
 
             {/* Where I've worked */}
-            <div className="space-y-6 xs:space-y-8 md:space-y-12 mb-10 xs:mb-12 md:mb-16">
+            <div className="space-y-5 xs:space-y-6 md:space-y-8 lg:space-y-12 mb-8 xs:mb-10 md:mb-16">
               <h3 className="text-xs xs:text-sm uppercase tracking-widest text-primary font-normal">WHERE I'VE WORKED</h3>
               
               {/* Job 1 */}

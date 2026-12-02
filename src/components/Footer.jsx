@@ -32,7 +32,7 @@ const Footer = () => {
         <div className="mb-8 xs:mb-10 md:mb-14">
           <h2 
             ref={nameRef}
-            className="text-[3.5rem] xs:text-[5rem] sm:text-[8rem] md:text-[10rem] lg:text-[13rem] xl:text-[16rem] font-black leading-none tracking-tighter whitespace-nowrap"
+            className="text-[2.5rem] xs:text-[4rem] sm:text-[7rem] md:text-[10rem] lg:text-[13rem] xl:text-[16rem] font-black leading-none tracking-tighter whitespace-nowrap"
             style={{
               background: `
                 radial-gradient(circle, currentColor 1.5px, transparent 1.5px),
@@ -54,13 +54,13 @@ const Footer = () => {
         </div>
 
         {/* Footer Info */}
-        <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-4 xs:gap-5 md:gap-6 pt-4 xs:pt-5 md:pt-6 border-t border-white/5">
-          <div className="text-xs xs:text-sm text-gray-500">
+        <div className="flex flex-row md:flex-row justify-between items-center md:items-end gap-3 xs:gap-4 md:gap-6 pt-4 xs:pt-5 md:pt-6 border-t border-white/5">
+          <div className="text-[10px] xs:text-xs md:text-sm text-gray-500">
             <p>© {currentYear} Barakat Titilope. Motion Graphics Designer.</p>
           </div>
 
           {/* Social Links */}
-          <div className="flex flex-wrap gap-3 xs:gap-4 md:gap-5 text-xs xs:text-sm text-gray-400">
+          <div className="flex flex-wrap gap-2 xs:gap-3 md:gap-5 text-[10px] xs:text-xs md:text-sm text-gray-400">
             <a
               href="https://www.linkedin.com/in/barakatolorunlogbon"
               target="_blank"

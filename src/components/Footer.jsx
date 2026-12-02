@@ -32,7 +32,7 @@ const Footer = () => {
         <div className="mb-8 xs:mb-10 md:mb-14">
           <h2 
             ref={nameRef}
-            className="text-[2.5rem] xs:text-[4rem] sm:text-[7rem] md:text-[10rem] lg:text-[13rem] xl:text-[16rem] font-black leading-none tracking-tighter whitespace-nowrap"
+            className="text-[2.5rem] xs:text-[4rem] sm:text-[8rem] md:text-[12rem] lg:text-[14rem] xl:text-[16rem] font-black leading-none tracking-tighter whitespace-nowrap"
             style={{
               background: `
                 radial-gradient(circle, currentColor 1.5px, transparent 1.5px),
@@ -60,7 +60,7 @@ const Footer = () => {
           </div>
 
           {/* Social Links */}
-          <div className="flex flex-wrap gap-2 xs:gap-3 md:gap-5 text-[10px] xs:text-xs md:text-sm text-gray-400">
+          <div className="flex flex-wrap gap-2 xs:gap-3 md:gap-6 text-[10px] xs:text-xs md:text-sm text-gray-400">
             <a
               href="https://www.linkedin.com/in/barakatolorunlogbon"
               target="_blank"

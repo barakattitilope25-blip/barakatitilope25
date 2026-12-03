@@ -37,7 +37,7 @@ const About = () => {
       {/* Much narrower container - more minimal */}
       <div className="max-w-3xl mx-auto">
         {/* Photo with container */}
-        <div className="relative mb-[400px] xs:mb-[500px] md:mb-[600px] lg:mb-[800px]">
+        <div className="relative mb-[600px] xs:mb-[700px] md:mb-[650px] lg:mb-[850px]">
           {/* Photo container - NO BLUE, only shows photo when loaded */}
           <div className="relative rounded-[1.5rem] xs:rounded-[2rem] md:rounded-[2.5rem] overflow-hidden aspect-[3/4] bg-dark-800">
             {/* Loading skeleton - dark background while loading */}

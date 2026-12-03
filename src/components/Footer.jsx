@@ -32,8 +32,9 @@ const Footer = () => {
         <div className="mb-8 xs:mb-10 md:mb-14">
           <h2 
             ref={nameRef}
-            className="text-[2.5rem] xs:text-[4rem] sm:text-[8rem] md:text-[18rem] lg:text-[22rem] xl:text-[26rem] font-black leading-none tracking-tighter whitespace-nowrap"
+            className="font-black leading-none tracking-tighter whitespace-nowrap"
             style={{
+              fontSize: 'clamp(2rem, 12vw, 6rem)', // Mobile: fluid sizing from 2rem to 6rem based on viewport
               background: `
                 radial-gradient(circle, currentColor 1.5px, transparent 1.5px),
                 radial-gradient(circle, currentColor 1.5px, transparent 1.5px)
@@ -49,7 +50,8 @@ const Footer = () => {
               transition: 'opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)',
             }}
           >
-            Barakat Titilope
+            <span className="hidden md:inline md:text-[12rem] lg:text-[14rem] xl:text-[16rem]">Barakat Titilope</span>
+            <span className="md:hidden">Barakat Titilope</span>
           </h2>
         </div>
 

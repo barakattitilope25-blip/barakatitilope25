@@ -56,13 +56,9 @@ const Footer = () => {
         </div>
 
         {/* Footer Info */}
-        <div className="flex flex-row md:flex-row justify-between items-center md:items-end gap-3 xs:gap-4 md:gap-6 pt-4 xs:pt-5 md:pt-6 border-t border-white/5">
-          <div className="text-[10px] xs:text-xs md:text-sm text-gray-500">
-            <p>© {currentYear} Barakat Titilope. Motion Graphics Designer.</p>
-          </div>
-
-          {/* Social Links */}
-          <div className="flex flex-wrap gap-2 xs:gap-3 md:gap-6 text-[10px] xs:text-xs md:text-sm text-gray-400">
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-3 xs:gap-4 md:gap-6 pt-4 xs:pt-5 md:pt-6 border-t border-white/5">
+          {/* Social Links - First on mobile */}
+          <div className="flex flex-wrap gap-3 xs:gap-4 md:gap-6 text-[10px] xs:text-xs md:text-sm text-gray-400 order-1 md:order-2">
             <a
               href="https://www.linkedin.com/in/barakatolorunlogbon"
               target="_blank"
@@ -87,6 +83,11 @@ const Footer = () => {
             >
               Instagram
             </a>
+          </div>
+          
+          {/* Copyright - Second on mobile */}
+          <div className="text-[10px] xs:text-xs md:text-sm text-gray-500 order-2 md:order-1">
+            <p>© {currentYear} Barakat Titilope. Motion Graphics Designer.</p>
           </div>
         </div>
       </div>

@@ -20,7 +20,7 @@ const Explorations = () => {
         </div>
 
         {/* Exploration Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 xs:gap-5 md:gap-6">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-3 xs:gap-4 md:gap-6 mb-16 xs:mb-20 md:mb-24">
           {explorations.map((item) => (
             <div
               key={item.id}

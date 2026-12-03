@@ -7,7 +7,7 @@ const Explorations = () => {
   ];
 
   return (
-    <section id="explorations" className="py-10 xs:py-14 md:py-18 h-sm:py-8 px-4 xs:px-6 bg-dark-900">
+    <section id="explorations" className="pt-20 xs:pt-24 md:pt-28 pb-10 xs:pb-14 md:pb-18 h-sm:pt-16 px-4 xs:px-6 bg-dark-900">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-8 xs:mb-10 md:mb-14">
@@ -20,7 +20,7 @@ const Explorations = () => {
         </div>
 
         {/* Exploration Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-3 xs:gap-4 md:gap-6 mb-16 xs:mb-20 md:mb-24">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-3 xs:gap-4 md:gap-6 mb-24 xs:mb-32 md:mb-40">
           {explorations.map((item) => (
             <div
               key={item.id}

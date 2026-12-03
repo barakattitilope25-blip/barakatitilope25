@@ -37,7 +37,9 @@ const ResumePage = () => {
           </div>
         </div>
       </div>
-      <Footer />
+      <div className="[&_footer]:py-6 [&_footer]:xs:py-8 [&_footer]:md:py-12">
+        <Footer />
+      </div>
     </>
   );
 };

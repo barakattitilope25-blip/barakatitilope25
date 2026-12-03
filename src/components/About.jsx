@@ -59,7 +59,7 @@ const About = () => {
 
           {/* Dark Card - STARTS BELOW (hidden), SLIDES UP on scroll to overlap image */}
           <div 
-            className="absolute left-0 right-0 bg-[#0f0f10] rounded-[1.25rem] xs:rounded-[1.5rem] md:rounded-[2rem] p-4 xs:p-5 md:p-8 lg:p-12 pb-8 xs:pb-10 md:pb-12 shadow-2xl border border-white/5"
+            className="absolute left-0 right-0 bg-[#0f0f10] rounded-[1.25rem] xs:rounded-[1.5rem] md:rounded-[2rem] p-4 xs:p-5 md:p-8 lg:p-12 pb-12 xs:pb-16 md:pb-16 shadow-2xl border border-white/5"
             style={{
               // Starts way below (out of view), slides up as you scroll
               top: `calc(100% + ${100 - (scrollProgress * 150)}px)`,

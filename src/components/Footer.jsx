@@ -29,7 +29,7 @@ const Footer = () => {
     <footer className="relative bg-dark-900 py-12 xs:py-16 md:py-20 h-sm:py-10 px-4 xs:px-6 overflow-hidden">
       <div className="max-w-7xl mx-auto">
         {/* Large Dotted Name - Inline with Particle Effect */}
-        <div className="mb-8 xs:mb-10 md:mb-14">
+        <div className="mb-12 xs:mb-16 md:mb-14">
           <h2 
             ref={nameRef}
             className="font-black leading-none tracking-tighter whitespace-nowrap"
@@ -50,7 +50,7 @@ const Footer = () => {
               transition: 'opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)',
             }}
           >
-            <span className="hidden md:inline md:text-[12rem] lg:text-[14rem] xl:text-[16rem]">Barakat Titilope</span>
+            <span className="hidden md:inline md:text-[7.5rem] lg:text-[7.5rem] xl:text-[7.5rem]">Barakat Titilope</span>
             <span className="md:hidden">Barakat Titilope</span>
           </h2>
         </div>
